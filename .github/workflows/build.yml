@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: rm -rf zyrox-tekst && unzip -o zyrox-tekst.zip
+      - run: rm -rf zyrox-tekst && unzip -o "zyrox-tekst.zip..zip"
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
